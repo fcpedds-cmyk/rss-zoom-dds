@@ -1,50 +1,60 @@
-<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0">
-  <channel>
-    <title>Lycée Déodat de Séverac - Blog ZOOM</title>
-    <link>https://deodat.mon-ent-occitanie.fr/lycee/actualites/zoom/blog.do</link>
-    <description>Actualités de la rubrique ZOOM du lycée Déodat de Séverac</description>
-    <language>fr</language>
-    <lastBuildDate>Fri, 04 Dec 2026 22:30:53 +0000</lastBuildDate>
-    <item>
-      <title>Atelier de Magie -  Saison 2027, 7ème édition</title>
-      <link>https://deodat.mon-ent-occitanie.fr/lycee/actualites/zoom/atelier-de-magie-saison-2027-7eme-edition-250909.htm?URL_BLOG_FILTRE=%2326293</link>
-      <guid isPermaLink="true">https://deodat.mon-ent-occitanie.fr/lycee/actualites/zoom/atelier-de-magie-saison-2027-7eme-edition-250909.htm?URL_BLOG_FILTRE=%2326293</guid>
-      <pubDate>Mon, 30 Nov 2026 08:59:00 +0000</pubDate>
-      <enclosure url="https://deodat.mon-ent-occitanie.fr/lectureFichiergw.do?ID_FICHIER=1518532913676" length="0" type="image/jpeg" />
-      <description><![CDATA[<p><img src="https://deodat.mon-ent-occitanie.fr/lectureFichiergw.do?ID_FICHIER=1518532913676" alt="Atelier de Magie -  Saison 2027, 7ème édition" /></p><p>Place à de nouveaux magiciens à Déodat !</p>]]></description>
-    </item>
-    <item>
-      <title>Maison des Lycéens</title>
-      <link>https://deodat.mon-ent-occitanie.fr/lycee/actualites/zoom/maison-des-lyceens-250367.htm?URL_BLOG_FILTRE=%2326259</link>
-      <guid isPermaLink="true">https://deodat.mon-ent-occitanie.fr/lycee/actualites/zoom/maison-des-lyceens-250367.htm?URL_BLOG_FILTRE=%2326259</guid>
-      <pubDate>Fri, 20 Nov 2026 17:01:00 +0000</pubDate>
-      <enclosure url="https://deodat.mon-ent-occitanie.fr/lectureFichiergw.do?ID_FICHIER=1518532913088" length="0" type="image/jpeg" />
-      <description><![CDATA[<p><img src="https://deodat.mon-ent-occitanie.fr/lectureFichiergw.do?ID_FICHIER=1518532913088" alt="Maison des Lycéens" /></p><p>Association gérée par des élèves pour impulser et valoriser la vie lycéenne.</p>]]></description>
-    </item>
-    <item>
-      <title>Passe ton hack d'abord_ (5e édition - 2027)</title>
-      <link>https://deodat.mon-ent-occitanie.fr/lycee/actualites/zoom/passe-ton-hack-d-abord-5e-edition-2027--249677.htm?URL_BLOG_FILTRE=%2326241</link>
-      <guid isPermaLink="true">https://deodat.mon-ent-occitanie.fr/lycee/actualites/zoom/passe-ton-hack-d-abord-5e-edition-2027--249677.htm?URL_BLOG_FILTRE=%2326241</guid>
-      <pubDate>Wed, 11 Nov 2026 18:08:00 +0000</pubDate>
-      <enclosure url="https://deodat.mon-ent-occitanie.fr/lectureFichiergw.do?ID_FICHIER=1518532912377" length="0" type="image/jpeg" />
-      <description><![CDATA[<p><img src="https://deodat.mon-ent-occitanie.fr/lectureFichiergw.do?ID_FICHIER=1518532912377" alt="Passe ton hack d'abord_ (5e édition - 2027)" /></p><p>Concours de cybersécurité pour les lycéens et BTS - Inscription avant le 11 décembre</p>]]></description>
-    </item>
-    <item>
-      <title>Voyage Bordeaux - Les moments forts</title>
-      <link>https://deodat.mon-ent-occitanie.fr/lycee/actualites/zoom/voyage-bordeaux-les-moments-forts-176624.htm?URL_BLOG_FILTRE=%2325875</link>
-      <guid isPermaLink="true">https://deodat.mon-ent-occitanie.fr/lycee/actualites/zoom/voyage-bordeaux-les-moments-forts-176624.htm?URL_BLOG_FILTRE=%2325875</guid>
-      <pubDate>Mon, 30 Mar 2026 08:29:00 +0000</pubDate>
-      <enclosure url="https://deodat.mon-ent-occitanie.fr/lectureFichiergw.do?ID_FICHIER=1518532908365" length="0" type="image/jpeg" />
-      <description><![CDATA[<p><img src="https://deodat.mon-ent-occitanie.fr/lectureFichiergw.do?ID_FICHIER=1518532908365" alt="Voyage Bordeaux - Les moments forts" /></p><p>Voyage Bordeaux - Les moments forts</p>]]></description>
-    </item>
-    <item>
-      <title>Une belle cinquième place du championnat de France UNSS futsal</title>
-      <link>https://deodat.mon-ent-occitanie.fr/lycee/actualites/zoom/une-belle-cinquieme-place-du-championnat-de-france-unss-futsal--95653.htm?URL_BLOG_FILTRE=%2325057</link>
-      <guid isPermaLink="true">https://deodat.mon-ent-occitanie.fr/lycee/actualites/zoom/une-belle-cinquieme-place-du-championnat-de-france-unss-futsal--95653.htm?URL_BLOG_FILTRE=%2325057</guid>
-      <pubDate>Wed, 09 Apr 2025 17:28:00 +0000</pubDate>
-      <enclosure url="https://deodat.mon-ent-occitanie.fr/lectureFichiergw.do?ID_FICHIER=1518532892406" length="0" type="image/jpeg" />
-      <description><![CDATA[<p><img src="https://deodat.mon-ent-occitanie.fr/lectureFichiergw.do?ID_FICHIER=1518532892406" alt="Une belle cinquième place du championnat de France UNSS futsal" /></p><p>Une belle cinquième place du championnat de France UNSS futsal</p>]]></description>
-    </item>
-  </channel>
+<channel>
+<title>Lycée Déodat de Séverac - Blog ZOOM</title>
+<link>https://deodat.mon-ent-occitanie.fr/lycee/actualites/zoom/blog.do</link>
+<description>Actualités de la rubrique ZOOM du lycée Déodat de Séverac</description>
+<language>fr</language>
+<lastBuildDate>Sat, 05 Dec 2026 20:36:15 +0000</lastBuildDate>
+<item>
+<title>Atelier de Magie - Saison 2027, 7ème édition</title>
+<link>https://deodat.mon-ent-occitanie.fr/lycee/actualites/zoom/atelier-de-magie-saison-2027-7eme-edition-250909.htm?URL_BLOG_FILTRE=%2326293</link>
+<guid isPermaLink="true">https://deodat.mon-ent-occitanie.fr/lycee/actualites/zoom/atelier-de-magie-saison-2027-7eme-edition-250909.htm?URL_BLOG_FILTRE=%2326293</guid>
+<pubDate>Mon, 30 Nov 2026 08:59:00 +0000</pubDate>
+<enclosure url="https://deodat.mon-ent-occitanie.fr/lectureFichiergw.do?ID_FICHIER=1518532913676" length="0" type="image/jpeg"/>
+<description>
+<![CDATA[ <p><img src="https://deodat.mon-ent-occitanie.fr/lectureFichiergw.do?ID_FICHIER=1518532913676" alt="Atelier de Magie -  Saison 2027, 7ème édition" /></p><p>Place à de nouveaux magiciens à Déodat !</p> ]]>
+</description>
+</item>
+<item>
+<title>Maison des Lycéens</title>
+<link>https://deodat.mon-ent-occitanie.fr/lycee/actualites/zoom/maison-des-lyceens-250367.htm?URL_BLOG_FILTRE=%2326259</link>
+<guid isPermaLink="true">https://deodat.mon-ent-occitanie.fr/lycee/actualites/zoom/maison-des-lyceens-250367.htm?URL_BLOG_FILTRE=%2326259</guid>
+<pubDate>Fri, 20 Nov 2026 17:01:00 +0000</pubDate>
+<enclosure url="https://deodat.mon-ent-occitanie.fr/lectureFichiergw.do?ID_FICHIER=1518532913088" length="0" type="image/jpeg"/>
+<description>
+<![CDATA[ <p><img src="https://deodat.mon-ent-occitanie.fr/lectureFichiergw.do?ID_FICHIER=1518532913088" alt="Maison des Lycéens" /></p><p>Association gérée par des élèves pour impulser et valoriser la vie lycéenne.</p> ]]>
+</description>
+</item>
+<item>
+<title>Passe ton hack d'abord_ (5e édition - 2027)</title>
+<link>https://deodat.mon-ent-occitanie.fr/lycee/actualites/zoom/passe-ton-hack-d-abord-5e-edition-2027--249677.htm?URL_BLOG_FILTRE=%2326241</link>
+<guid isPermaLink="true">https://deodat.mon-ent-occitanie.fr/lycee/actualites/zoom/passe-ton-hack-d-abord-5e-edition-2027--249677.htm?URL_BLOG_FILTRE=%2326241</guid>
+<pubDate>Wed, 11 Nov 2026 18:08:00 +0000</pubDate>
+<enclosure url="https://deodat.mon-ent-occitanie.fr/lectureFichiergw.do?ID_FICHIER=1518532912377" length="0" type="image/jpeg"/>
+<description>
+<![CDATA[ <p><img src="https://deodat.mon-ent-occitanie.fr/lectureFichiergw.do?ID_FICHIER=1518532912377" alt="Passe ton hack d'abord_ (5e édition - 2027)" /></p><p>Concours de cybersécurité pour les lycéens et BTS - Inscription avant le 11 décembre</p> ]]>
+</description>
+</item>
+<item>
+<title>Voyage Bordeaux - Les moments forts</title>
+<link>https://deodat.mon-ent-occitanie.fr/lycee/actualites/zoom/voyage-bordeaux-les-moments-forts-176624.htm?URL_BLOG_FILTRE=%2325875</link>
+<guid isPermaLink="true">https://deodat.mon-ent-occitanie.fr/lycee/actualites/zoom/voyage-bordeaux-les-moments-forts-176624.htm?URL_BLOG_FILTRE=%2325875</guid>
+<pubDate>Mon, 30 Mar 2026 08:29:00 +0000</pubDate>
+<enclosure url="https://deodat.mon-ent-occitanie.fr/lectureFichiergw.do?ID_FICHIER=1518532908365" length="0" type="image/jpeg"/>
+<description>
+<![CDATA[ <p><img src="https://deodat.mon-ent-occitanie.fr/lectureFichiergw.do?ID_FICHIER=1518532908365" alt="Voyage Bordeaux - Les moments forts" /></p><p>Voyage Bordeaux - Les moments forts</p> ]]>
+</description>
+</item>
+<item>
+<title>Une belle cinquième place du championnat de France UNSS futsal</title>
+<link>https://deodat.mon-ent-occitanie.fr/lycee/actualites/zoom/une-belle-cinquieme-place-du-championnat-de-france-unss-futsal--95653.htm?URL_BLOG_FILTRE=%2325057</link>
+<guid isPermaLink="true">https://deodat.mon-ent-occitanie.fr/lycee/actualites/zoom/une-belle-cinquieme-place-du-championnat-de-france-unss-futsal--95653.htm?URL_BLOG_FILTRE=%2325057</guid>
+<pubDate>Wed, 09 Apr 2025 17:28:00 +0000</pubDate>
+<enclosure url="https://deodat.mon-ent-occitanie.fr/lectureFichiergw.do?ID_FICHIER=1518532892406" length="0" type="image/jpeg"/>
+<description>
+<![CDATA[ <p><img src="https://deodat.mon-ent-occitanie.fr/lectureFichiergw.do?ID_FICHIER=1518532892406" alt="Une belle cinquième place du championnat de France UNSS futsal" /></p><p>Une belle cinquième place du championnat de France UNSS futsal</p> ]]>
+</description>
+</item>
+</channel>
+</rss>
 </rss>
